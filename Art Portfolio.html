@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spirit's Portfolio</title>
+    <link rel="stylesheet" href="Art Portfolio.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Spirit's Art Portfolio</h1>
+    </header>
+
+    <div class="container">
+        <!-- Profile Section -->
+        <aside class="profile">
+            <div class="avatar">
+                <img src="Illia pfp 2 (1).png" alt="Blue Profile Charcter">
+            </div>
+            <h2>Gillian Rivard</h2>
+            <p>@SpiritMoonArt</p>
+            <p>rivarglo57@gmail.com</p>
+        <div class="welcome">
+            <div class="welcome-image">
+                <img src="Website persona (1).PNG" alt="Online Persona">
+            </div>
+            <button id="messageBtn">Say Hello!</button>
+            <p id="message">Welcome to my portfolio!</p>
+        </div>
+        </aside>
+
+        <!--All art shown is made by me-->
+
+        <!-- Gallery -->
+        <main class="gallery">
+            <h2>My Artwork</h2>
+            <div class="art-grid">
+                <!-- Drawings -->
+                <div class="artwork">
+                    <img src="Bulla.jpeg" alt="Artwork 1">
+                </div>
+                <div class="artwork">
+                    <img src="Angy Redraw.png" alt="Artwork 2">
+                </div>
+                <div class="artwork">
+                    <img src="GG Designs.jpeg" alt="Artwork 3">
+                </div>
+                <div class="artwork">
+                    <img src="Obedience.jpeg" alt="Artwork 4">
+                </div>
+            </div>
+        </main>
+
+        <!-- Artwork Slideshow -->
+        <section class="featured">
+            <h2>Featured Artwork</h2>
+            <div id="slideshow">
+                <img id="featuredImage"
+                     src="Bulla.jpeg"
+                     alt="Featured artwork">
+            </div>
+            <button id="pauseBtn">Pause Slideshow</button>
+            <p>Click artwork to enlarge!</p>
+            <p>↓Visit my socials↓</p>
+             <div class="slideshow-bottom">
+                 <a href="https://www.instagram.com/spiritmoon_art/">
+                    <img src="Sticker Design.png" alt="Second artwork">
+                </a>
+            </div>
+        </section>
+    </div>
+
+    <!-- ENLARGED IMAGE -->
+    <div id="lightbox">
+        <button id="closeBtn">X</button>
+        <img id="largeArt" src="" alt="Enlarged artwork">
+    </div>
+
+    <script src="Art Portfolio.js"></script>
+
+</body>
+</html>
